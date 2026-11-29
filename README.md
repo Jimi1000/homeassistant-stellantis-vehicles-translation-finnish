@@ -241,9 +241,9 @@ Andrea Donno
 Fabian  
 
 **🥉 5 BEERS**  
+cob@feldmess.de  
 Someone  
 Dieter  
-SA Energy  
 <sub>*and other heroes*</sub>
 
 **⭐ 4 BEERS**  
@@ -262,9 +262,9 @@ Kristian
 <sub>*and other heroes*</sub>
 
 **⭐ 1 BEERS**  
+Someone  
 Harald  
 Someone  
-Fritz  
 <sub>*and other heroes*</sub>
 
 ### Want to join the Club?
